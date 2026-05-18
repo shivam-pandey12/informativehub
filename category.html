@@ -6,15 +6,27 @@
     <title>Category Fallback | Informative Hub</title>
     <meta name="description" content="Legacy category fallback route for Informative Hub. Indexable category pages now live on clean /categories/{slug}/ URLs." />
     <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href="https://infromativehub.mhhroizons.com/explore/" />
+    <script>
+      (() => {
+        if (window.location.protocol === "file:") return;
+        const params = new URLSearchParams(window.location.search);
+        const rawSlug = params.get("slug") || params.get("category") || "";
+        const slug = rawSlug.trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+        const target = slug ? `/categories/${encodeURIComponent(slug)}/` : "/explore/";
+        window.location.replace(`${target}${window.location.hash || ""}`);
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="prefetch" href="explore.html" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="prefetch" href="/explore/" />
+    <link rel="icon" type="image/png" sizes="1254x1254" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <link rel="stylesheet" href="/styles.css" />
     <script>
       (() => {
         const stored = localStorage.getItem("informative-hub-theme");
@@ -22,17 +34,17 @@
         else if (window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.dataset.theme = "dark";
       })();
     </script>
-    <script defer src="data.js"></script>
-    <script defer src="app.js"></script>
+    <script defer src="/data.js"></script>
+    <script defer src="/app.js"></script>
   </head>
   <body data-page="category">
     <header data-header></header>
     <main>
       <section class="page-hero glass-panel">
         <div class="breadcrumbs" data-category-breadcrumb>
-          <a class="transition-link" href="index.html">Home</a>
+          <a class="transition-link" href="/">Home</a>
           <span>/</span>
-          <a class="transition-link" href="explore.html">Explore</a>
+          <a class="transition-link" href="/explore/">Explore</a>
         </div>
         <p class="section-kicker">Category Page</p>
         <h1 class="page-title" data-category-title>Category</h1>

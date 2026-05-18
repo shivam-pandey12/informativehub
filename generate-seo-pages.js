@@ -106,7 +106,7 @@ if (typeof module !== "undefined" && module.exports) {
 
 const data = loadContentData();
 writeDataModule(data);
-const siteUrl = (process.env.SITE_URL || data.site.baseUrl || "https://informativehub.example").replace(/\/$/, "");
+const siteUrl = (process.env.SITE_URL || data.site.baseUrl || "https://infromativehub.mhhroizons.com").replace(/\/$/, "");
 const gaMeasurementId = (process.env.GA4_MEASUREMENT_ID || "").trim();
 const searchConsoleVerification = (process.env.SEARCH_CONSOLE_VERIFICATION || "").trim();
 
@@ -121,8 +121,6 @@ const staticPages = {
 const articlePath = (slug) => `/articles/${slug}/`;
 const categoryPath = (slug) => `/categories/${slug}/`;
 const absoluteUrl = (pathname) => `${siteUrl}${pathname}`;
-const sitePathToFile = (sitePath) =>
-  sitePath === "/" ? "index.html" : sitePath.endsWith("/") ? `${sitePath.replace(/^\//, "")}index.html` : sitePath.replace(/^\//, "");
 const assetPrefixFor = (relativeOutputPath) => {
   const directory = path.dirname(relativeOutputPath);
   if (!directory || directory === ".") {
@@ -134,9 +132,9 @@ const createLinks = (relativeOutputPath) => {
   const prefix = assetPrefixFor(relativeOutputPath);
   return {
     asset: (assetPath) => `${prefix}${assetPath}`,
-    site: (sitePath) => `${prefix}${sitePathToFile(sitePath)}`,
-    article: (slug) => `${prefix}${sitePathToFile(articlePath(slug))}`,
-    category: (slug) => `${prefix}${sitePathToFile(categoryPath(slug))}`,
+    site: (sitePath) => sitePath,
+    article: (slug) => articlePath(slug),
+    category: (slug) => categoryPath(slug),
   };
 };
 
@@ -336,7 +334,7 @@ function renderHead({
   canonicalPath,
   assetPrefix = "",
   ogType = "website",
-  ogImage = "/favicon.svg",
+  ogImage = "/favicon.png",
   robots = "index,follow",
   schema = [],
   includeArticleEnhancements = false,
@@ -368,7 +366,8 @@ function renderHead({
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="icon" type="image/svg+xml" href="${assetPrefix}favicon.svg" />
+    <link rel="icon" type="image/png" sizes="1254x1254" href="${assetPrefix}favicon.png" />
+    <link rel="apple-touch-icon" href="${assetPrefix}favicon.png" />
     <link rel="alternate" type="application/rss+xml" title="Informative Hub Feed" href="${assetPrefix}feed.xml" />
     <link rel="manifest" href="${assetPrefix}site.webmanifest" />
     <link rel="stylesheet" href="${assetPrefix}styles.css" />
@@ -1191,6 +1190,25 @@ function notFoundContent(links) {
   `;
 }
 
+function legacy404RedirectScript() {
+  return `
+    <script>
+      (() => {
+        if (window.location.protocol === "file:") return;
+        const pathname = window.location.pathname.toLowerCase();
+        const params = new URLSearchParams(window.location.search);
+        const cleanSlug = (value) => String(value || "").trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+
+        if (/\\/(category|catergory)\\.html$/.test(pathname)) {
+          const slug = cleanSlug(params.get("slug") || params.get("category"));
+          const target = slug ? "/categories/" + encodeURIComponent(slug) + "/" : "/explore/";
+          window.location.replace(target + (window.location.hash || ""));
+        }
+      })();
+    </script>
+  `;
+}
+
 function writeFile(relativePath, content) {
   const fullPath = path.join(root, relativePath);
   fs.mkdirSync(path.dirname(fullPath), { recursive: true });
@@ -1353,7 +1371,7 @@ function buildPages() {
   writeFile(
     "404.html",
     pageShell({
-      head: renderHead({
+      head: `${renderHead({
         title: pageTitle("404 Page Not Found"),
         description: metaDescription("The page you were looking for drifted off course. Return home or jump into a random article."),
         canonicalPath: staticPages.notFound,
@@ -1363,7 +1381,7 @@ function buildPages() {
           { name: "Home", path: "/" },
           { name: "404", path: staticPages.notFound },
         ]),
-      }),
+      })}${legacy404RedirectScript()}`,
       bodyAttrs: 'data-page="404"',
       content: notFoundContent(notFoundLinks),
     })
@@ -1454,9 +1472,9 @@ function buildManifest() {
         theme_color: "#E6C79C",
         icons: [
           {
-            src: "/favicon.svg",
-            sizes: "any",
-            type: "image/svg+xml",
+            src: "/favicon.png",
+            sizes: "1254x1254",
+            type: "image/png",
           },
         ],
       },

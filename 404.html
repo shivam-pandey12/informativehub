@@ -13,11 +13,11 @@
     <meta property="og:title" content="404 Page Not Found | Informative Hub" />
     <meta property="og:description" content="The page you were looking for drifted off course. Return home or jump into a random article." />
     <meta property="og:url" content="https://infromativehub.mhhroizons.com/404.html" />
-    <meta property="og:image" content="https://infromativehub.mhhroizons.com/favicon.svg" />
+    <meta property="og:image" content="https://infromativehub.mhhroizons.com/favicon.png" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="404 Page Not Found | Informative Hub" />
     <meta name="twitter:description" content="The page you were looking for drifted off course. Return home or jump into a random article." />
-    <meta name="twitter:image" content="https://infromativehub.mhhroizons.com/favicon.svg" />
+    <meta name="twitter:image" content="https://infromativehub.mhhroizons.com/favicon.png" />
     
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -25,7 +25,8 @@
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="icon" type="image/png" sizes="1254x1254" href="favicon.png" />
+    <link rel="apple-touch-icon" href="favicon.png" />
     <link rel="alternate" type="application/rss+xml" title="Informative Hub Feed" href="feed.xml" />
     <link rel="manifest" href="site.webmanifest" />
     <link rel="stylesheet" href="styles.css" />
@@ -43,6 +44,21 @@
     <script defer src="data.js"></script>
     <script defer src="app.js"></script>
   
+    <script>
+      (() => {
+        if (window.location.protocol === "file:") return;
+        const pathname = window.location.pathname.toLowerCase();
+        const params = new URLSearchParams(window.location.search);
+        const cleanSlug = (value) => String(value || "").trim().toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-+|-+$/g, "");
+
+        if (/\/(category|catergory)\.html$/.test(pathname)) {
+          const slug = cleanSlug(params.get("slug") || params.get("category"));
+          const target = slug ? "/categories/" + encodeURIComponent(slug) + "/" : "/explore/";
+          window.location.replace(target + (window.location.hash || ""));
+        }
+      })();
+    </script>
+  
   </head>
   <body data-page="404">
     
@@ -55,8 +71,8 @@
           The route exists only in another timeline. Head back home, or let Informative Hub choose a random article worth your attention instead.
         </p>
         <div class="hero__actions" style="justify-content: center; margin-top: 28px;">
-          <a class="button button--primary transition-link" href="index.html">Go Home</a>
-          <a class="button button--secondary transition-link" href="articles/the-psychology-of-deep-focus/index.html" data-random-article>Random Article</a>
+          <a class="button button--primary transition-link" href="/">Go Home</a>
+          <a class="button button--secondary transition-link" href="/articles/the-psychology-of-deep-focus/" data-random-article>Random Article</a>
         </div>
       </section>
     </main>

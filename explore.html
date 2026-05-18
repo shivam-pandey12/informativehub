@@ -6,17 +6,25 @@
     <title>Explore Articles by Keyword and Intent</title>
     <meta name="description" content="Legacy explore route for Informative Hub. Use the clean /explore/ route for the indexable version of this page." />
     <meta name="robots" content="noindex,follow" />
-    <link rel="canonical" href="https://informativehub.example/explore/" />
+    <link rel="canonical" href="https://infromativehub.mhhroizons.com/explore/" />
+    <script>
+      (() => {
+        if (window.location.protocol !== "file:") {
+          window.location.replace(`/explore/${window.location.search || ""}${window.location.hash || ""}`);
+        }
+      })();
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link rel="prefetch" href="index.html" />
-    <link rel="prefetch" href="about.html" />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="prefetch" href="/" />
+    <link rel="prefetch" href="/about/" />
+    <link rel="icon" type="image/png" sizes="1254x1254" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <link rel="stylesheet" href="/styles.css" />
     <script>
       (() => {
         const stored = localStorage.getItem("informative-hub-theme");
@@ -24,15 +32,15 @@
         else if (window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.dataset.theme = "dark";
       })();
     </script>
-    <script defer src="data.js"></script>
-    <script defer src="app.js"></script>
+    <script defer src="/data.js"></script>
+    <script defer src="/app.js"></script>
   </head>
   <body data-page="explore">
     <header data-header></header>
     <main>
       <section class="page-hero glass-panel">
         <div class="breadcrumbs">
-          <a class="transition-link" href="index.html">Home</a>
+          <a class="transition-link" href="/">Home</a>
           <span>/</span>
           <span>Explore</span>
         </div>
