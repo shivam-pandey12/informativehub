@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Explore Articles by Keyword and Intent</title>
+    <meta name="description" content="Legacy explore route for Informative Hub. Use the clean /explore/ route for the indexable version of this page." />
+    <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href="https://informativehub.example/explore/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="prefetch" href="index.html" />
+    <link rel="prefetch" href="about.html" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      (() => {
+        const stored = localStorage.getItem("informative-hub-theme");
+        if (stored) document.documentElement.dataset.theme = stored;
+        else if (window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.dataset.theme = "dark";
+      })();
+    </script>
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body data-page="explore">
+    <header data-header></header>
+    <main>
+      <section class="page-hero glass-panel">
+        <div class="breadcrumbs">
+          <a class="transition-link" href="index.html">Home</a>
+          <span>/</span>
+          <span>Explore</span>
+        </div>
+        <p class="section-kicker">Explore Page</p>
+        <h1 class="page-title">A calmer way to browse knowledge</h1>
+        <p class="page-summary">
+          Search titles, tags, and content instantly, then filter by reading time and momentum. The entire page is tuned to help you keep reading without feeling lost.
+        </p>
+      </section>
+
+      <section class="page-shell glass-panel">
+        <div class="search-shell search-shell--large" data-search-root>
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+          </span>
+          <input
+            class="search-input search-input--large"
+            type="search"
+            aria-label="Search the library"
+            autocomplete="off"
+            spellcheck="false"
+            data-search-input
+            data-explore-query
+          />
+          <div class="search-dropdown" data-search-dropdown></div>
+        </div>
+        <div class="chip-row" data-explore-categories style="margin-top: 22px;"></div>
+      </section>
+
+      <section class="filter-bar glass-panel">
+        <div class="filter-group">
+          <span class="filter-label">Read Time</span>
+          <select class="filter-select" data-read-time>
+            <option value="">Any length</option>
+            <option value="3">Up to 3 minutes</option>
+            <option value="5">Up to 5 minutes</option>
+            <option value="8">Up to 8 minutes</option>
+          </select>
+        </div>
+        <div class="filter-group">
+          <span class="filter-label">Sort</span>
+          <select class="filter-select" data-sort>
+            <option value="popular">Popular</option>
+            <option value="latest">Latest</option>
+            <option value="shortest">Shortest</option>
+          </select>
+        </div>
+      </section>
+
+      <section class="article-grid" data-explore-grid></section>
+      <section data-explore-empty></section>
+    </main>
+    <footer data-footer></footer>
+  </body>
+</html>

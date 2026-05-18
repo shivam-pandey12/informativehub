@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Horizon Dispatch | Latest Updates from MH Horizon Hubs</title>
+    <meta name="description" content="Follow the latest updates, releases, dev logs, feature upgrades, and progress notes from GameHub, Informative Hub, MockHorizon, Quizora, Python Lab, FocusF..." />
+    <meta name="robots" content="index,follow" />
+    <link rel="canonical" href="https://infromativehub.mhhroizons.com/updates/" />
+    <meta property="og:site_name" content="Informative Hub" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Horizon Dispatch | Latest Updates from MH Horizon Hubs" />
+    <meta property="og:description" content="Follow the latest updates, releases, dev logs, feature upgrades, and progress notes from GameHub, Informative Hub, MockHorizon, Quizora, Python Lab, FocusF..." />
+    <meta property="og:url" content="https://infromativehub.mhhroizons.com/updates/" />
+    <meta property="og:image" content="https://infromativehub.mhhroizons.com/favicon.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Horizon Dispatch | Latest Updates from MH Horizon Hubs" />
+    <meta name="twitter:description" content="Follow the latest updates, releases, dev logs, feature upgrades, and progress notes from GameHub, Informative Hub, MockHorizon, Quizora, Python Lab, FocusF..." />
+    <meta name="twitter:image" content="https://infromativehub.mhhroizons.com/favicon.svg" />
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="icon" type="image/svg+xml" href="../favicon.svg" />
+    <link rel="alternate" type="application/rss+xml" title="Informative Hub Feed" href="../feed.xml" />
+    <link rel="manifest" href="../site.webmanifest" />
+    <link rel="stylesheet" href="../styles.css" />
+    
+    <script>
+      (() => {
+        const stored = localStorage.getItem("informative-hub-theme");
+        if (stored) document.documentElement.dataset.theme = stored;
+        else if (window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.dataset.theme = "dark";
+      })();
+    </script>
+    
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"CollectionPage","name":"Horizon Dispatch","description":"Latest updates, releases, dev logs, feature upgrades, and progress notes from MH Horizon hubs.","url":"https://infromativehub.mhhroizons.com/updates/","isPartOf":"https://infromativehub.mhhroizons.com/"}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://infromativehub.mhhroizons.com/"},{"@type":"ListItem","position":2,"name":"Updates","item":"https://infromativehub.mhhroizons.com/updates/"}]}</script>
+    
+    <script defer src="../data.js"></script>
+    <script defer src="../app.js"></script>
+  
+  </head>
+  <body data-page="updates">
+    
+    <header data-header></header>
+    <main>
+      <section class="dispatch-hero glass-panel">
+        <div class="dispatch-hero__copy" data-reveal>
+          <div class="breadcrumbs">
+            <a class="transition-link" href="../index.html">Home</a>
+            <span>/</span>
+            <span>Updates</span>
+          </div>
+          <p class="section-kicker">MH Horizon Broadcast Center</p>
+          <h1 class="dispatch-hero__title">Horizon Dispatch</h1>
+          <p class="dispatch-hero__subtitle">Latest updates, releases, fixes, experiments, and progress logs from every MH Horizon hub.</p>
+          <p class="dispatch-hero__text">A living signal board for everything being built, polished, launched, paused, and upgraded across MH Horizon.</p>
+          <div class="dispatch-receiver" aria-label="Receiving signals from GameHub, Informative Hub, MockHorizon, Quizora, Python Lab, FocusForge, and RecipifyHub.">
+            <span class="dispatch-receiver__dot" aria-hidden="true"></span>
+            <span>Receiving signals from GameHub, Informative Hub, MockHorizon, Quizora, Python Lab, FocusForge, and RecipifyHub.</span>
+          </div>
+        </div>
+        <div class="dispatch-hero__visual" aria-hidden="true">
+          <div class="dispatch-map">
+            <svg class="dispatch-map__lines" viewBox="0 0 520 360" role="presentation" focusable="false">
+              <path class="dispatch-line dispatch-line--orbit" d="M122 180 C142 74 378 74 398 180 C378 286 142 286 122 180" />
+              <path class="dispatch-line" d="M260 180 C214 150 176 106 120 76" />
+              <path class="dispatch-line" d="M260 180 C206 178 162 178 98 180" />
+              <path class="dispatch-line" d="M260 180 C214 210 176 254 120 284" />
+              <path class="dispatch-line" d="M260 180 C260 132 260 92 260 48" />
+              <path class="dispatch-line" d="M260 180 C306 150 344 106 400 76" />
+              <path class="dispatch-line" d="M260 180 C314 178 358 178 422 180" />
+              <path class="dispatch-line" d="M260 180 C306 210 344 254 400 284" />
+            </svg>
+            <span class="dispatch-node dispatch-node--main">
+              <span>MH</span>
+              <b>MH Horizon</b>
+              <small>Signal Core</small>
+            </span>
+            <a class="dispatch-node dispatch-node--gamehub" href="#gamehub" aria-label="Open GameHub hub"><b>GameHub</b></a>
+            <a class="dispatch-node dispatch-node--informative" href="#informative-hub" aria-label="Open Informative Hub hub"><b>Informative Hub</b></a>
+            <a class="dispatch-node dispatch-node--mockhorizon" href="#mockhorizon" aria-label="Open MockHorizon hub"><b>MockHorizon</b></a>
+            <a class="dispatch-node dispatch-node--quizora" href="#quizora" aria-label="Open Quizora hub"><b>Quizora</b></a>
+            <a class="dispatch-node dispatch-node--pythonlab" href="#python-lab" aria-label="Open Python Lab hub"><b>Python Lab</b></a>
+            <a class="dispatch-node dispatch-node--focusforge" href="#focusforge" aria-label="Open FocusForge hub"><b>FocusForge</b></a>
+            <a class="dispatch-node dispatch-node--recipify" href="#recipifyhub" aria-label="Open RecipifyHub hub"><b>RecipifyHub</b></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section container dispatch-section" aria-labelledby="latest-signal">
+        <div class="section-heading">
+          <div class="section-heading__copy">
+            <p class="section-kicker">Latest Signal</p>
+            <h2 class="section-title" id="latest-signal">The strongest update right now</h2>
+            <p class="section-subtitle">Chosen from Flagship dispatches first, then the newest update across the MH Horizon network.</p>
+          </div>
+        </div>
+        
+    <article class="dispatch-featured surface-panel" data-reveal>
+      <div class="dispatch-featured__signal" aria-hidden="true"></div>
+      <p class="section-kicker">Latest Signal</p>
+      
+    <div class="dispatch-card__meta">
+      <span class="dispatch-badge dispatch-badge--hub">Informative Hub</span>
+      <span class="dispatch-badge">Launch Note</span>
+      <span class="dispatch-badge dispatch-badge--status">Released</span>
+      <span class="dispatch-badge dispatch-badge--importance">Flagship</span>
+      <span class="dispatch-date"><time datetime="2026-05-10">May 10, 2026</time></span>
+    </div>
+    <h3 class="dispatch-featured__title">Horizon Dispatch joins Informative Hub</h3>
+    <p class="dispatch-featured__summary">A new update center is being added to track progress, launches, experiments, and behind-the-build notes from every MH Horizon hub.</p>
+    <div class="dispatch-tags"><span class="tag-chip">Updates</span><span class="tag-chip">MH Horizon</span><span class="tag-chip">Dispatch</span></div>
+    
+  
+    </article>
+  
+      </section>
+
+      <section class="dispatch-controls glass-panel" data-dispatch-controls aria-labelledby="browse-dispatches">
+        <div class="section-heading dispatch-controls__heading">
+          <div class="section-heading__copy">
+            <p class="section-kicker">Browse Dispatches</p>
+            <h2 class="section-title" id="browse-dispatches">Tune the signal feed</h2>
+          </div>
+          <p class="dispatch-count" data-dispatch-count>Showing 7 dispatches</p>
+        </div>
+        <div class="dispatch-search">
+          <span class="search-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+          </span>
+          <input class="dispatch-search__input" type="search" placeholder="Search dispatches..." aria-label="Search dispatches" autocomplete="off" spellcheck="false" data-dispatch-search-input />
+        </div>
+        <div class="dispatch-filters">
+          
+    <div class="dispatch-filter-group" role="group" aria-label="Hub">
+      <span class="filter-label">Hub</span>
+      <div class="dispatch-chip-row">
+        <button class="chip dispatch-filter-chip is-active" type="button" data-dispatch-filter="hub" data-filter-value="" aria-pressed="true">All</button>
+        <button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="hub" data-filter-value="GameHub" aria-pressed="false">GameHub</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="hub" data-filter-value="Informative Hub" aria-pressed="false">Informative Hub</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="hub" data-filter-value="MockHorizon" aria-pressed="false">MockHorizon</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="hub" data-filter-value="Quizora" aria-pressed="false">Quizora</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="hub" data-filter-value="Python Lab" aria-pressed="false">Python Lab</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="hub" data-filter-value="FocusForge" aria-pressed="false">FocusForge</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="hub" data-filter-value="RecipifyHub" aria-pressed="false">RecipifyHub</button>
+      </div>
+    </div>
+  
+          
+    <div class="dispatch-filter-group" role="group" aria-label="Update Type">
+      <span class="filter-label">Update Type</span>
+      <div class="dispatch-chip-row">
+        <button class="chip dispatch-filter-chip is-active" type="button" data-dispatch-filter="type" data-filter-value="" aria-pressed="true">All Types</button>
+        <button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="type" data-filter-value="Launch Note" aria-pressed="false">Launch Note</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="type" data-filter-value="Feature Update" aria-pressed="false">Feature Update</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="type" data-filter-value="Product Update" aria-pressed="false">Product Update</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="type" data-filter-value="UI/UX Upgrade" aria-pressed="false">UI/UX Upgrade</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="type" data-filter-value="UI/Content Update" aria-pressed="false">UI/Content Update</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="type" data-filter-value="Bug Fix" aria-pressed="false">Bug Fix</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="type" data-filter-value="Dev Log" aria-pressed="false">Dev Log</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="type" data-filter-value="Coming Soon" aria-pressed="false">Coming Soon</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="type" data-filter-value="Behind the Build" aria-pressed="false">Behind the Build</button>
+      </div>
+    </div>
+  
+          
+    <div class="dispatch-filter-group" role="group" aria-label="Status">
+      <span class="filter-label">Status</span>
+      <div class="dispatch-chip-row">
+        <button class="chip dispatch-filter-chip is-active" type="button" data-dispatch-filter="status" data-filter-value="" aria-pressed="true">All Status</button>
+        <button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="status" data-filter-value="Released" aria-pressed="false">Released</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="status" data-filter-value="In Progress" aria-pressed="false">In Progress</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="status" data-filter-value="Testing" aria-pressed="false">Testing</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="status" data-filter-value="Planned" aria-pressed="false">Planned</button><button class="chip dispatch-filter-chip" type="button" data-dispatch-filter="status" data-filter-value="Paused" aria-pressed="false">Paused</button>
+      </div>
+    </div>
+  
+        </div>
+        <noscript><p class="dispatch-noscript">Filtering needs JavaScript, but every dispatch is already visible below in newest-first order.</p></noscript>
+      </section>
+
+      <section class="section container dispatch-section" aria-label="Signal timeline">
+        <div class="dispatch-timeline" data-dispatch-feed>
+          
+    <article
+      class="dispatch-card surface-panel"
+      id="informativehub-dispatch-launch"
+      data-dispatch-card
+      data-dispatch-hub="Informative Hub"
+      data-dispatch-type="Launch Note"
+      data-dispatch-status="Released"
+      data-dispatch-search="horizon dispatch joins informative hub a new update center is being added to track progress, launches, experiments, and behind-the-build notes from every mh horizon hub. informative hub launch note released updates mh horizon dispatch"
+      data-reveal
+    >
+      <span class="dispatch-card__node" aria-hidden="true"></span>
+      
+    <div class="dispatch-card__meta">
+      <span class="dispatch-badge dispatch-badge--hub">Informative Hub</span>
+      <span class="dispatch-badge">Launch Note</span>
+      <span class="dispatch-badge dispatch-badge--status">Released</span>
+      <span class="dispatch-badge dispatch-badge--importance">Flagship</span>
+      <span class="dispatch-date"><time datetime="2026-05-10">May 10, 2026</time></span>
+    </div>
+    <h3 class="dispatch-card__title">Horizon Dispatch joins Informative Hub</h3>
+    <p class="dispatch-card__summary">A new update center is being added to track progress, launches, experiments, and behind-the-build notes from every MH Horizon hub.</p>
+    <div class="dispatch-tags"><span class="tag-chip">Updates</span><span class="tag-chip">MH Horizon</span><span class="tag-chip">Dispatch</span></div>
+    
+  
+    </article>
+  
+    <article
+      class="dispatch-card surface-panel"
+      id="gamehub-ludo-ivory-polish"
+      data-dispatch-card
+      data-dispatch-hub="GameHub"
+      data-dispatch-type="Dev Log"
+      data-dispatch-status="In Progress"
+      data-dispatch-search="3d ludo royale enters ivory royale polish phase local multiplayer, bot personalities, cinematic dice rolls, and premium ivory royale visuals are being refined before release. gamehub dev log in progress 3d ludo local multiplayer ivory royale"
+      data-reveal
+    >
+      <span class="dispatch-card__node" aria-hidden="true"></span>
+      
+    <div class="dispatch-card__meta">
+      <span class="dispatch-badge dispatch-badge--hub">GameHub</span>
+      <span class="dispatch-badge">Dev Log</span>
+      <span class="dispatch-badge dispatch-badge--status">In Progress</span>
+      <span class="dispatch-badge dispatch-badge--importance">Flagship</span>
+      <span class="dispatch-date"><time datetime="2026-05-09">May 9, 2026</time></span>
+    </div>
+    <h3 class="dispatch-card__title">3D Ludo Royale enters Ivory Royale polish phase</h3>
+    <p class="dispatch-card__summary">Local multiplayer, bot personalities, cinematic dice rolls, and premium Ivory Royale visuals are being refined before release.</p>
+    <div class="dispatch-tags"><span class="tag-chip">3D Ludo</span><span class="tag-chip">Local Multiplayer</span><span class="tag-chip">Ivory Royale</span></div>
+    
+  
+    </article>
+  
+    <article
+      class="dispatch-card surface-panel"
+      id="focusforge-docs-upgrade"
+      data-dispatch-card
+      data-dispatch-hub="FocusForge"
+      data-dispatch-type="Feature Update"
+      data-dispatch-status="Released"
+      data-dispatch-search="documentation center upgraded for students focusforge documentation now explains planner tools, revision flows, billing help, and support guidance in a cleaner student-friendly format. focusforge feature update released documentation study tools support"
+      data-reveal
+    >
+      <span class="dispatch-card__node" aria-hidden="true"></span>
+      
+    <div class="dispatch-card__meta">
+      <span class="dispatch-badge dispatch-badge--hub">FocusForge</span>
+      <span class="dispatch-badge">Feature Update</span>
+      <span class="dispatch-badge dispatch-badge--status">Released</span>
+      <span class="dispatch-badge dispatch-badge--importance">Major</span>
+      <span class="dispatch-date"><time datetime="2026-05-08">May 8, 2026</time></span>
+    </div>
+    <h3 class="dispatch-card__title">Documentation center upgraded for students</h3>
+    <p class="dispatch-card__summary">FocusForge documentation now explains planner tools, revision flows, billing help, and support guidance in a cleaner student-friendly format.</p>
+    <div class="dispatch-tags"><span class="tag-chip">Documentation</span><span class="tag-chip">Study Tools</span><span class="tag-chip">Support</span></div>
+    
+  
+    </article>
+  
+    <article
+      class="dispatch-card surface-panel"
+      id="mockhorizon-cbt-workflow-testing"
+      data-dispatch-card
+      data-dispatch-hub="MockHorizon"
+      data-dispatch-type="Product Update"
+      data-dispatch-status="Testing"
+      data-dispatch-search="cbt paper workflow moves into testing mockhorizon is improving exam routes, admin preview, local-first attempts, result analysis, and jee-style cbt flow. mockhorizon product update testing cbt jee testing"
+      data-reveal
+    >
+      <span class="dispatch-card__node" aria-hidden="true"></span>
+      
+    <div class="dispatch-card__meta">
+      <span class="dispatch-badge dispatch-badge--hub">MockHorizon</span>
+      <span class="dispatch-badge">Product Update</span>
+      <span class="dispatch-badge dispatch-badge--status">Testing</span>
+      <span class="dispatch-badge dispatch-badge--importance">Major</span>
+      <span class="dispatch-date"><time datetime="2026-05-07">May 7, 2026</time></span>
+    </div>
+    <h3 class="dispatch-card__title">CBT paper workflow moves into testing</h3>
+    <p class="dispatch-card__summary">MockHorizon is improving exam routes, admin preview, local-first attempts, result analysis, and JEE-style CBT flow.</p>
+    <div class="dispatch-tags"><span class="tag-chip">CBT</span><span class="tag-chip">JEE</span><span class="tag-chip">Testing</span></div>
+    
+  
+    </article>
+  
+    <article
+      class="dispatch-card surface-panel"
+      id="informativehub-research-format"
+      data-dispatch-card
+      data-dispatch-hub="Informative Hub"
+      data-dispatch-type="UI/Content Update"
+      data-dispatch-status="Released"
+      data-dispatch-search="research-style article system gets richer informative hub now supports richer long-form layouts with quotes, insights, takeaways, math blocks, graphs, and cleaner article rendering. informative hub ui/content update released articles research style seo"
+      data-reveal
+    >
+      <span class="dispatch-card__node" aria-hidden="true"></span>
+      
+    <div class="dispatch-card__meta">
+      <span class="dispatch-badge dispatch-badge--hub">Informative Hub</span>
+      <span class="dispatch-badge">UI/Content Update</span>
+      <span class="dispatch-badge dispatch-badge--status">Released</span>
+      <span class="dispatch-badge dispatch-badge--importance">Major</span>
+      <span class="dispatch-date"><time datetime="2026-05-06">May 6, 2026</time></span>
+    </div>
+    <h3 class="dispatch-card__title">Research-style article system gets richer</h3>
+    <p class="dispatch-card__summary">Informative Hub now supports richer long-form layouts with quotes, insights, takeaways, math blocks, graphs, and cleaner article rendering.</p>
+    <div class="dispatch-tags"><span class="tag-chip">Articles</span><span class="tag-chip">Research Style</span><span class="tag-chip">SEO</span></div>
+    
+  
+    </article>
+  
+    <article
+      class="dispatch-card surface-panel"
+      id="recipify-migration-planning"
+      data-dispatch-card
+      data-dispatch-hub="RecipifyHub"
+      data-dispatch-type="Dev Log"
+      data-dispatch-status="Planned"
+      data-dispatch-search="recipe data migration planning begins recipifyhub is preparing a cleaner firebase-friendly structure while keeping official recipe data organized and scalable. recipifyhub dev log planned recipes firebase migration"
+      data-reveal
+    >
+      <span class="dispatch-card__node" aria-hidden="true"></span>
+      
+    <div class="dispatch-card__meta">
+      <span class="dispatch-badge dispatch-badge--hub">RecipifyHub</span>
+      <span class="dispatch-badge">Dev Log</span>
+      <span class="dispatch-badge dispatch-badge--status">Planned</span>
+      <span class="dispatch-badge dispatch-badge--importance">Major</span>
+      <span class="dispatch-date"><time datetime="2026-05-05">May 5, 2026</time></span>
+    </div>
+    <h3 class="dispatch-card__title">Recipe data migration planning begins</h3>
+    <p class="dispatch-card__summary">RecipifyHub is preparing a cleaner Firebase-friendly structure while keeping official recipe data organized and scalable.</p>
+    <div class="dispatch-tags"><span class="tag-chip">Recipes</span><span class="tag-chip">Firebase</span><span class="tag-chip">Migration</span></div>
+    
+  
+    </article>
+  
+    <article
+      class="dispatch-card surface-panel"
+      id="gamehub-online-roadmap"
+      data-dispatch-card
+      data-dispatch-hub="GameHub"
+      data-dispatch-type="Behind the Build"
+      data-dispatch-status="Planned"
+      data-dispatch-search="local-first games prepare for future online rooms gamehub is focusing on strong local-first games first, while keeping room-based and real-time multiplayer expansion possible later. gamehub behind the build planned gamehub multiplayer roadmap"
+      data-reveal
+    >
+      <span class="dispatch-card__node" aria-hidden="true"></span>
+      
+    <div class="dispatch-card__meta">
+      <span class="dispatch-badge dispatch-badge--hub">GameHub</span>
+      <span class="dispatch-badge">Behind the Build</span>
+      <span class="dispatch-badge dispatch-badge--status">Planned</span>
+      <span class="dispatch-badge dispatch-badge--importance">Major</span>
+      <span class="dispatch-date"><time datetime="2026-04-30">April 30, 2026</time></span>
+    </div>
+    <h3 class="dispatch-card__title">Local-first games prepare for future online rooms</h3>
+    <p class="dispatch-card__summary">GameHub is focusing on strong local-first games first, while keeping room-based and real-time multiplayer expansion possible later.</p>
+    <div class="dispatch-tags"><span class="tag-chip">GameHub</span><span class="tag-chip">Multiplayer</span><span class="tag-chip">Roadmap</span></div>
+    
+  
+    </article>
+  
+        </div>
+        <div class="dispatch-empty empty-state glass-panel" data-dispatch-empty hidden>
+          <div class="empty-state__art">IH</div>
+          <h3>No dispatches found for this signal yet.</h3>
+          <p>Try changing the hub, type, or status filter.</p>
+        </div>
+      </section>
+
+      <section class="section container dispatch-section" aria-labelledby="hub-signal-overview">
+        <div class="section-heading">
+          <div class="section-heading__copy">
+            <p class="section-kicker">Hub Signal Overview</p>
+            <h2 class="section-title" id="hub-signal-overview">Every hub at a glance</h2>
+            <p class="section-subtitle">A compact readback of update volume and latest state across the MH Horizon universe.</p>
+          </div>
+        </div>
+        <div class="dispatch-hub-grid">
+          
+        <article class="dispatch-hub-card surface-panel" data-reveal>
+          <span class="dispatch-hub-card__mark" aria-hidden="true">GA</span>
+          <div>
+            <h3>GameHub</h3>
+            <p>2 updates</p>
+            <span>Latest: In Progress - May 9, 2026</span>
+          </div>
+        </article>
+      
+        <article class="dispatch-hub-card surface-panel" data-reveal>
+          <span class="dispatch-hub-card__mark" aria-hidden="true">IN</span>
+          <div>
+            <h3>Informative Hub</h3>
+            <p>2 updates</p>
+            <span>Latest: Released - May 10, 2026</span>
+          </div>
+        </article>
+      
+        <article class="dispatch-hub-card surface-panel" data-reveal>
+          <span class="dispatch-hub-card__mark" aria-hidden="true">MO</span>
+          <div>
+            <h3>MockHorizon</h3>
+            <p>1 update</p>
+            <span>Latest: Testing - May 7, 2026</span>
+          </div>
+        </article>
+      
+        <article class="dispatch-hub-card surface-panel" data-reveal>
+          <span class="dispatch-hub-card__mark" aria-hidden="true">QU</span>
+          <div>
+            <h3>Quizora</h3>
+            <p>0 updates</p>
+            <span>Latest: No signal yet</span>
+          </div>
+        </article>
+      
+        <article class="dispatch-hub-card surface-panel" data-reveal>
+          <span class="dispatch-hub-card__mark" aria-hidden="true">PY</span>
+          <div>
+            <h3>Python Lab</h3>
+            <p>0 updates</p>
+            <span>Latest: No signal yet</span>
+          </div>
+        </article>
+      
+        <article class="dispatch-hub-card surface-panel" data-reveal>
+          <span class="dispatch-hub-card__mark" aria-hidden="true">FO</span>
+          <div>
+            <h3>FocusForge</h3>
+            <p>1 update</p>
+            <span>Latest: Released - May 8, 2026</span>
+          </div>
+        </article>
+      
+        <article class="dispatch-hub-card surface-panel" data-reveal>
+          <span class="dispatch-hub-card__mark" aria-hidden="true">RE</span>
+          <div>
+            <h3>RecipifyHub</h3>
+            <p>1 update</p>
+            <span>Latest: Planned - May 5, 2026</span>
+          </div>
+        </article>
+      
+        </div>
+      </section>
+    </main>
+    <footer data-footer></footer>
+  
+  </body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://infromativehub.mhhroizons.com/sitemap.xml

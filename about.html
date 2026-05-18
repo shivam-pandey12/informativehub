@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Informative Hub and Editorial Values</title>
+    <meta name="description" content="Legacy about route for Informative Hub. Use the clean /about/ route for the indexable version of this page." />
+    <meta name="robots" content="noindex,follow" />
+    <link rel="canonical" href="https://informativehub.example/about/" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="prefetch" href="index.html" />
+    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+    <link rel="stylesheet" href="styles.css" />
+    <script>
+      (() => {
+        const stored = localStorage.getItem("informative-hub-theme");
+        if (stored) document.documentElement.dataset.theme = stored;
+        else if (window.matchMedia("(prefers-color-scheme: dark)").matches) document.documentElement.dataset.theme = "dark";
+      })();
+    </script>
+    <script defer src="data.js"></script>
+    <script defer src="app.js"></script>
+  </head>
+  <body data-page="about">
+    <header data-header></header>
+    <main>
+      <section class="page-hero glass-panel">
+        <div class="breadcrumbs">
+          <a class="transition-link" href="index.html">Home</a>
+          <span>/</span>
+          <span>About</span>
+        </div>
+        <p class="section-kicker">About Informative Hub</p>
+        <h1 class="page-title">A frontend experience built around reading comfort</h1>
+        <p class="page-summary">
+          Informative Hub is a static, premium editorial concept focused on immersive typography, calm discovery, and the feeling that one more article is always worth opening.
+        </p>
+      </section>
+
+      <section class="section container--narrow">
+        <div class="metrics-grid" data-about-metrics></div>
+      </section>
+
+      <section class="about-layout" data-about-layout></section>
+      <section class="legal-grid" data-legal-grid></section>
+    </main>
+    <footer data-footer></footer>
+  </body>
+</html>

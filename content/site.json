@@ -1,0 +1,289 @@
+{
+  "site": {
+    "name": "Informative Hub",
+    "tagline": "Thoughtful reading for relentlessly curious minds.",
+    "description": "A premium reading-first frontend experience blending editorial calm, futuristic polish, and immersive discovery.",
+    "baseUrl": "https://infromativehub.mhhroizons.com",
+    "publishingCadence": "3-5 thoughtful articles every week",
+    "organization": "MH HORIZON"
+  },
+  "placeholderSearches": [
+    "Search psychology...",
+    "Search space...",
+    "Search interfaces...",
+    "Search attention...",
+    "Search history...",
+    "Search case studies...",
+    "Search what if scenarios..."
+  ],
+  "dispatchUpdates": [
+    {
+      "id": "gamehub-ludo-ivory-polish",
+      "hub": "GameHub",
+      "type": "Dev Log",
+      "status": "In Progress",
+      "importance": "Flagship",
+      "title": "3D Ludo Royale enters Ivory Royale polish phase",
+      "summary": "Local multiplayer, bot personalities, cinematic dice rolls, and premium Ivory Royale visuals are being refined before release.",
+      "date": "2026-05-09",
+      "tags": [
+        "3D Ludo",
+        "Local Multiplayer",
+        "Ivory Royale"
+      ]
+    },
+    {
+      "id": "focusforge-docs-upgrade",
+      "hub": "FocusForge",
+      "type": "Feature Update",
+      "status": "Released",
+      "importance": "Major",
+      "title": "Documentation center upgraded for students",
+      "summary": "FocusForge documentation now explains planner tools, revision flows, billing help, and support guidance in a cleaner student-friendly format.",
+      "date": "2026-05-08",
+      "tags": [
+        "Documentation",
+        "Study Tools",
+        "Support"
+      ]
+    },
+    {
+      "id": "mockhorizon-cbt-workflow-testing",
+      "hub": "MockHorizon",
+      "type": "Product Update",
+      "status": "Testing",
+      "importance": "Major",
+      "title": "CBT paper workflow moves into testing",
+      "summary": "MockHorizon is improving exam routes, admin preview, local-first attempts, result analysis, and JEE-style CBT flow.",
+      "date": "2026-05-07",
+      "tags": [
+        "CBT",
+        "JEE",
+        "Testing"
+      ]
+    },
+    {
+      "id": "informativehub-research-format",
+      "hub": "Informative Hub",
+      "type": "UI/Content Update",
+      "status": "Released",
+      "importance": "Major",
+      "title": "Research-style article system gets richer",
+      "summary": "Informative Hub now supports richer long-form layouts with quotes, insights, takeaways, math blocks, graphs, and cleaner article rendering.",
+      "date": "2026-05-06",
+      "tags": [
+        "Articles",
+        "Research Style",
+        "SEO"
+      ]
+    },
+    {
+      "id": "recipify-migration-planning",
+      "hub": "RecipifyHub",
+      "type": "Dev Log",
+      "status": "Planned",
+      "importance": "Major",
+      "title": "Recipe data migration planning begins",
+      "summary": "RecipifyHub is preparing a cleaner Firebase-friendly structure while keeping official recipe data organized and scalable.",
+      "date": "2026-05-05",
+      "tags": [
+        "Recipes",
+        "Firebase",
+        "Migration"
+      ]
+    },
+    {
+      "id": "gamehub-online-roadmap",
+      "hub": "GameHub",
+      "type": "Behind the Build",
+      "status": "Planned",
+      "importance": "Major",
+      "title": "Local-first games prepare for future online rooms",
+      "summary": "GameHub is focusing on strong local-first games first, while keeping room-based and real-time multiplayer expansion possible later.",
+      "date": "2026-04-30",
+      "tags": [
+        "GameHub",
+        "Multiplayer",
+        "Roadmap"
+      ]
+    },
+    {
+      "id": "informativehub-dispatch-launch",
+      "hub": "Informative Hub",
+      "type": "Launch Note",
+      "status": "Released",
+      "importance": "Flagship",
+      "title": "Horizon Dispatch joins Informative Hub",
+      "summary": "A new update center is being added to track progress, launches, experiments, and behind-the-build notes from every MH Horizon hub.",
+      "date": "2026-05-10",
+      "tags": [
+        "Updates",
+        "MH Horizon",
+        "Dispatch"
+      ]
+    }
+  ],
+  "categories": [
+    {
+      "slug": "case-study-lab",
+      "name": "Dedicated Case Study",
+      "icon": "CS",
+      "description": "Flagship deep dives into companies, research, systems, failures, and discoveries using evidence, charts, maps, and actionable lessons.",
+      "accent": "#D8B07A",
+      "darkAccent": "#9ED3FF",
+      "isFlagship": true,
+      "specialties": [
+        "Graphs + charts",
+        "Maps + timelines",
+        "Actionable takeaways"
+      ]
+    },
+    {
+      "slug": "what-if-lab",
+      "name": "What If Lab",
+      "icon": "W?",
+      "description": "Flagship scenario essays built for curiosity, with sliders, simulations, consequence maps, and calm interactive forecasting.",
+      "accent": "#DFC39A",
+      "darkAccent": "#8ECFFF",
+      "isFlagship": true,
+      "specialties": [
+        "Interactive sliders",
+        "Scenario simulation",
+        "Curiosity-first analysis"
+      ]
+    },
+    {
+      "slug": "psychology",
+      "name": "Psychology",
+      "icon": "◎",
+      "description": "Attention, memory, motivation, and the invisible patterns shaping daily behavior.",
+      "accent": "#E6C79C",
+      "darkAccent": "#8ECAFF"
+    },
+    {
+      "slug": "space",
+      "name": "Space",
+      "icon": "✦",
+      "description": "Cosmic perspective, deep time, and the technologies that help us see farther.",
+      "accent": "#D6C0A8",
+      "darkAccent": "#9BCFFF"
+    },
+    {
+      "slug": "design",
+      "name": "Design",
+      "icon": "◫",
+      "description": "Interfaces, systems, and subtle decisions that make technology feel human.",
+      "accent": "#E6C79C",
+      "darkAccent": "#8BC6FF"
+    },
+    {
+      "slug": "technology",
+      "name": "Technology",
+      "icon": "⌘",
+      "description": "Tools, humane software, and the future of digital thinking.",
+      "accent": "#D9C8AF",
+      "darkAccent": "#79C2FF"
+    },
+    {
+      "slug": "history",
+      "name": "History",
+      "icon": "⌛",
+      "description": "Old routes, enduring ideas, and the stories still shaping modern life.",
+      "accent": "#E0C8A6",
+      "darkAccent": "#A3D6FF"
+    },
+    {
+      "slug": "culture",
+      "name": "Culture",
+      "icon": "◌",
+      "description": "Books, rituals, cities, and the shared habits that keep curiosity alive.",
+      "accent": "#E8D3B6",
+      "darkAccent": "#9FD2FF"
+    }
+  ],
+  "quickFacts": [
+    {
+      "title": "Octopuses edit their own neural messages.",
+      "description": "Unlike humans, octopuses can alter RNA instructions in their nervous system, helping them adapt quickly to temperature changes.",
+      "category": "Space"
+    },
+    {
+      "title": "Your memory prefers stories over facts.",
+      "description": "The brain stores information more easily when it can attach emotion, sequence, and surprise to a piece of knowledge.",
+      "category": "Psychology"
+    },
+    {
+      "title": "The night sky is a time machine.",
+      "description": "When you look at distant stars, you are seeing light that began traveling years, centuries, or even millennia ago.",
+      "category": "Space"
+    },
+    {
+      "title": "Good typography reduces cognitive drag.",
+      "description": "Readable line lengths and generous spacing help the eye move smoothly, which can improve comprehension and reduce fatigue.",
+      "category": "Design"
+    },
+    {
+      "title": "Ancient trade routes spread ideas faster than armies.",
+      "description": "Paper, spices, mathematics, and storytelling traditions all traveled alongside merchants long before modern networks existed.",
+      "category": "History"
+    },
+    {
+      "title": "Curiosity spikes when something is almost explained.",
+      "description": "A small information gap creates tension, and the mind becomes motivated to close it by learning more.",
+      "category": "Technology"
+    },
+    {
+      "title": "Libraries quietly changed city life.",
+      "description": "Public reading rooms extended education beyond schools and helped create more democratic access to knowledge.",
+      "category": "Culture"
+    },
+    {
+      "title": "Walking improves idea generation.",
+      "description": "Light movement appears to help the brain make looser associations, which is why so many breakthroughs arrive mid-stroll.",
+      "category": "Psychology"
+    }
+  ],
+  "articleOrder": [
+    "the-psychology-of-deep-focus",
+    "a-beginners-guide-to-curiosity-loops",
+    "why-we-remember-stories-better-than-facts",
+    "the-quiet-design-of-frictionless-interfaces",
+    "how-interfaces-disappear-into-reading",
+    "what-space-telescopes-teach-us-about-patience",
+    "why-the-midnight-sky-feels-so-immersive",
+    "inside-the-future-of-humane-ai",
+    "cities-built-around-books",
+    "the-history-of-ideas-that-traveled-by-sea",
+    "the-ancient-roads-behind-modern-networks",
+    "why-habits-survive-when-motivation-doesnt",
+    "the-hidden-cost-of-constant-context-switching",
+    "how-rooms-quietly-shape-behavior",
+    "how-mission-control-makes-calm-under-pressure",
+    "what-mars-rovers-teach-us-about-slow-discovery",
+    "the-human-psychology-of-looking-at-earth-from-space",
+    "why-your-brain-loves-scrolling-and-why-its-hard-to-stop",
+    "why-time-feels-faster-as-you-grow-older-science-explained-simply",
+    "inside-how-a-calm-checkout-redesign-lifted-retention-across-three-markets",
+    "what-if-a-major-city-lost-the-internet-for-24-hours-an-interactive-scenario",
+    "the-hidden-psychology-behind-procrastination-its-not-laziness",
+    "how-ai-is-quietly-changing-your-daily-life-without-you-noticing",
+    "will-ai-replace-students-or-make-them-smarter",
+    "why-you-feel-tired-even-after-doing-nothing",
+    "why-overthinking-happens-and-how-to-break-the-loop",
+    "why-your-brain-craves-dopamine-and-how-it-controls-you",
+    "what-happens-in-your-brain-when-you-fall-in-love-science-and-reality",
+    "what-if-humans-suddenly-stopped-using-the-internet-for-24-hours",
+    "how-ports-became-engines-of-knowledge",
+    "why-maps-changed-empires",
+    "the-social-life-of-ancient-infrastructure",
+    "why-third-places-still-matter-in-a-screen-age",
+    "how-bookshops-become-memory-machines",
+    "the-rituals-that-keep-cities-human",
+    "designing-for-calm-in-a-notification-world",
+    "why-great-products-edit-themselves",
+    "the-case-for-gentle-defaults",
+    "when-software-feels-like-a-good-colleague",
+    "the-slow-craft-of-trustworthy-automation",
+    "what-humane-tools-borrow-from-editors"
+  ]
+}
