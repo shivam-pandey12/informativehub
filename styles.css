@@ -411,6 +411,15 @@ button {
   border-color: color-mix(in srgb, var(--accent), transparent 28%);
 }
 
+.brand__mark img {
+  width: 70%;
+  height: 70%;
+  display: block;
+  object-fit: contain;
+  border-radius: 12px;
+  filter: drop-shadow(0 8px 14px color-mix(in srgb, var(--glow), transparent 48%));
+}
+
 .brand__copy {
   display: grid;
   gap: 4px;

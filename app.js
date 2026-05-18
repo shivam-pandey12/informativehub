@@ -331,7 +331,7 @@
     host.innerHTML = `
       <div class="nav-shell">
         <a class="brand transition-link" href="${pageLink("home")}" aria-label="Informative Hub home">
-          <span class="brand__mark">IH</span>
+          <span class="brand__mark"><img src="${resolveSitePath("/favicon.png")}" alt="" width="34" height="34" decoding="async" /></span>
           <span class="brand__copy">
             <span class="brand__name">Informative Hub</span>
             <span class="brand__tagline">Read deeply. Discover calmly.</span>
@@ -375,7 +375,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <a class="brand transition-link" href="${pageLink("home")}">
-            <span class="brand__mark">IH</span>
+            <span class="brand__mark"><img src="${resolveSitePath("/favicon.png")}" alt="" width="34" height="34" decoding="async" /></span>
             <span class="brand__copy">
               <span class="brand__name">Informative Hub</span>
               <span class="brand__tagline">${data.site.tagline || "Thoughtful reading"}</span>
